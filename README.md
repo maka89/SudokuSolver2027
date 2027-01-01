@@ -1,4 +1,4 @@
-# SudokSolver2027
+# SudokuSolver2027
 New and faster version of Sudoku Solver.
 
 Wanted to implement some strategies to the solver... Added hidden singles strategy.
